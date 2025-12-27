@@ -1,0 +1,79 @@
+# ===== CREATE .gitignore =====
+
+## Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+## VS user settings
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.pidb
+*.svclog
+*.orig
+
+## Visual Studio Code
+.vscode/
+
+## Rider / JetBrains
+.idea/
+
+## OS junk
+.DS_Store
+Thumbs.db
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/packages/
+
+## Transient files
+*.tmp
+*.temp
+
+## Publish output
+publish/
+artifacts/
+
+## ASP.NET
+appsettings.*.local.json
+
+## Entity Framework
+migrations/
+
+## Logs
+*.log
+
+## Test results
+TestResults/
+*.trx
+.coverage
+.coveragexml
+
+## Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## Packages (don’t commit restored packages)
+packages/
+
+## Rider caches
+.idea/
+.idea.*
+*.sln.iml
+
+## Node (if used)
+node_modules/
+
+## Rider solution metadata
+.sln.DotSettings
+
+## Local tooling
+.env
+.env.*
+

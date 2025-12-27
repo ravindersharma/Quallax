@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Quallax.Api/Quallax.Api.csproj" />
+    <Project Path="src/Quallax.Application/Quallax.Application.csproj" />
+    <Project Path="src/Quallax.Domain/Quallax.Domain.csproj" />
+    <Project Path="src/Quallax.Infrastructure/Quallax.Infrastructure.csproj" />
+    <Project Path="src/Quallax.Shared/Quallax.Shared.csproj" />
+    <Project Path="src/Quallax.Worker/Quallax.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Quallax.IntegrationTests/Quallax.IntegrationTests.csproj" />
+    <Project Path="tests/Quallax.LoadTests/Quallax.LoadTests.csproj" />
+    <Project Path="tests/Quallax.UnitTests/Quallax.UnitTests.csproj" />
+  </Folder>
+</Solution>
